@@ -1,0 +1,20 @@
+{
+  "name": "pyg_nightly",
+  "package": "pyg-nightly",
+  "version": "1.0.0",
+  "title": "مكتبة pyg_nightly — مكتبة torch_geometric للغة APL للغة APL",
+  "description": "مكتبة torch_geometric للغة APL. كلمات عربية للغة APL تلف حزمة torch_geometric.",
+  "entry": "pyg_nightly_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyg-nightly"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyg_nightly"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyg_nightly"
+}
